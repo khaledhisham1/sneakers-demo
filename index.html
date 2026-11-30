@@ -2,41 +2,57 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sneaker Store — Demo</title>
-<meta name="description" content="Premium multi-brand sneaker store — demo">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>STRIDE — Sneakers, Curated</title>
+<meta name="description" content="Original sneakers from the world's best brands. Cash on delivery all over Egypt.">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="logo-mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="announce">Free delivery over EGP 3,000 · Cash on delivery all over Egypt · New drops every week</div>
-<header class="nav">
-  <a class="logo" href="#/" aria-label="Home"><span class="logo-box">YOUR LOGO</span></a>
-  <nav class="links">
-    <a href="#/shop?tag=new">New Arrivals</a>
-    <a href="#/shop?gender=Men">Men</a>
-    <a href="#/shop?gender=Women">Women</a>
+<div class="announce"><div class="track"><span>FREE DELIVERY OVER EGP 3,000</span><span>CASH ON DELIVERY ALL OVER EGYPT</span><span>100% ORIGINAL — GUARANTEED</span><span>FREE EXCHANGE WITHIN 14 DAYS</span><span>FREE DELIVERY OVER EGP 3,000</span><span>CASH ON DELIVERY ALL OVER EGYPT</span><span>100% ORIGINAL — GUARANTEED</span><span>FREE EXCHANGE WITHIN 14 DAYS</span></div></div>
+
+<header class="nav" id="nav">
+  <button class="ib menu-btn" id="menuBtn" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+  <a class="logo" href="#/" aria-label="STRIDE home"><img src="logo.svg" alt="STRIDE"></a>
+  <nav class="links" id="links">
+    <a href="#/shop?tag=new">New</a>
+    <a href="#/shop?cat=Lifestyle">Lifestyle</a>
+    <a href="#/shop?cat=Running">Running</a>
+    <a href="#/shop?cat=Basketball">Basketball</a>
     <a href="#/#brands">Brands</a>
-    <a href="#/shop">Collections</a>
     <a href="#/shop?tag=sale" class="sale">Sale</a>
   </nav>
   <div class="icons">
-    <label class="search"><input id="q" type="search" placeholder="Search sneakers" aria-label="Search"><div id="sugg" class="sugg"></div></label>
-    <a href="#/admin" class="icon-btn" title="Store dashboard">Dashboard</a>
-    <a href="#/cart" class="icon-btn bag">Bag <b id="bagCount">0</b></a>
+    <button class="ib" id="searchBtn" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <a class="ib" href="#/shop?tag=wish" aria-label="Wishlist"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9.2C1.6 7.3 4 4 7.4 4c2 0 3.6 1.2 4.6 2.7C13 5.2 14.6 4 16.6 4 20 4 22.4 7.3 21 10.8 19 15.6 12 20 12 20z"/></svg></a>
+    <a class="ib bag" href="#/cart" aria-label="Bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><b id="bagCount">0</b></a>
   </div>
 </header>
+
+<div class="search-ov" id="searchOv" hidden>
+  <div class="search-box"><input id="q" type="search" placeholder="Search sneakers, brands…" aria-label="Search" autocomplete="off"><button class="ib" id="searchClose" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div id="sugg" class="sugg"></div>
+</div>
+
 <main id="app"></main>
+
 <footer class="foot">
-  <div class="cols">
-    <div><h4>Customer Support</h4><a href="#/">Contact</a><a href="#/">Shipping &amp; Returns</a><a href="#/">Size Guide</a></div>
-    <div><h4>About</h4><a href="#/">Our Story</a><a href="#/">Stores</a></div>
-    <div><h4>Payment</h4><p>Cash on Delivery · Cards &amp; InstaPay (coming soon)</p></div>
-    <div><h4>Newsletter</h4><form class="nl" onsubmit="event.preventDefault();toast('Subscribed ✓');this.reset()"><input type="email" required placeholder="Your email" aria-label="Email"><button>Join</button></form></div>
+  <div class="foot-top">
+    <img src="logo-light.svg" alt="STRIDE" class="foot-logo">
+    <form class="nl" id="nl"><input type="email" required placeholder="Email for new drops" aria-label="Email"><button>Subscribe</button></form>
   </div>
-  <p class="small">Demo store · Photos from Unsplash (free license) · Brand names belong to their owners</p>
+  <div class="cols">
+    <div><h4>Shop</h4><a href="#/shop?tag=new">New arrivals</a><a href="#/shop?tag=best">Best sellers</a><a href="#/shop?tag=sale">Sale</a></div>
+    <div><h4>Help</h4><a href="#/shop">Shipping &amp; delivery</a><a href="#/shop">Returns &amp; exchange</a><a href="#/shop">Size guide</a></div>
+    <div><h4>Company</h4><a href="#/shop">About us</a><a href="#/shop">Stores</a><a href="#/shop">Contact</a></div>
+    <div><h4>Follow</h4><a href="#/">Instagram</a><a href="#/">TikTok</a><a href="#/">Facebook</a></div>
+  </div>
+  <div class="foot-bot"><span>© 2026 STRIDE. Demo store.</span><span>Cash on delivery · Visa · InstaPay (soon)</span></div>
 </footer>
+
 <div id="toast" class="toast" role="status"></div>
 <script src="app.js"></script>
 </body>
