@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sneaker Store — Demo</title>
+<meta name="description" content="Premium multi-brand sneaker store — demo">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="announce">Free delivery over EGP 3,000 · Cash on delivery all over Egypt · New drops every week</div>
+<header class="nav">
+  <a class="logo" href="#/" aria-label="Home"><span class="logo-box">YOUR LOGO</span></a>
+  <nav class="links">
+    <a href="#/shop?tag=new">New Arrivals</a>
+    <a href="#/shop?gender=Men">Men</a>
+    <a href="#/shop?gender=Women">Women</a>
+    <a href="#/#brands">Brands</a>
+    <a href="#/shop">Collections</a>
+    <a href="#/shop?tag=sale" class="sale">Sale</a>
+  </nav>
+  <div class="icons">
+    <label class="search"><input id="q" type="search" placeholder="Search sneakers" aria-label="Search"><div id="sugg" class="sugg"></div></label>
+    <a href="#/admin" class="icon-btn" title="Store dashboard">Dashboard</a>
+    <a href="#/cart" class="icon-btn bag">Bag <b id="bagCount">0</b></a>
+  </div>
+</header>
+<main id="app"></main>
+<footer class="foot">
+  <div class="cols">
+    <div><h4>Customer Support</h4><a href="#/">Contact</a><a href="#/">Shipping &amp; Returns</a><a href="#/">Size Guide</a></div>
+    <div><h4>About</h4><a href="#/">Our Story</a><a href="#/">Stores</a></div>
+    <div><h4>Payment</h4><p>Cash on Delivery · Cards &amp; InstaPay (coming soon)</p></div>
+    <div><h4>Newsletter</h4><form class="nl" onsubmit="event.preventDefault();toast('Subscribed ✓');this.reset()"><input type="email" required placeholder="Your email" aria-label="Email"><button>Join</button></form></div>
+  </div>
+  <p class="small">Demo store · Photos from Unsplash (free license) · Brand names belong to their owners</p>
+</footer>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
